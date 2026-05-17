@@ -4,5 +4,205 @@
   "version": "0.1.0",
   "category": "2d",
   "theme": "prototyping",
-  "assets": []
+  "totalAssets": 13,
+  "sources": [
+    "Kenney Development Essentials"
+  ],
+  "assets": [
+    {
+      "id": "kenney-development-essentials/Preview",
+      "name": "Preview",
+      "path": "assets/kenney/development-essentials/Preview.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-angular",
+      "name": "Gradient Angular",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-angular.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-horizontal-mirror",
+      "name": "Gradient Horizontal Mirror",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-horizontal-mirror.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-horizontal",
+      "name": "Gradient Horizontal",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-horizontal.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-radial",
+      "name": "Gradient Radial",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-radial.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-vertical-mirror",
+      "name": "Gradient Vertical Mirror",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-vertical-mirror.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/gradient-vertical",
+      "name": "Gradient Vertical",
+      "path": "assets/kenney/development-essentials/Gradient/gradient-vertical.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/default-normal",
+      "name": "Default Normal",
+      "path": "assets/kenney/development-essentials/Normal map/default-normal.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/checkerboard-transparent",
+      "name": "Checkerboard Transparent",
+      "path": "assets/kenney/development-essentials/Checkerboard/checkerboard-transparent.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/checkerboard",
+      "name": "Checkerboard",
+      "path": "assets/kenney/development-essentials/Checkerboard/checkerboard.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/uv-texture",
+      "name": "Uv Texture",
+      "path": "assets/kenney/development-essentials/UV texture/uv-texture.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/perlin-noise-small",
+      "name": "Perlin Noise Small",
+      "path": "assets/kenney/development-essentials/Noise/perlin-noise-small.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    },
+    {
+      "id": "kenney-development-essentials/perlin-noise",
+      "name": "Perlin Noise",
+      "path": "assets/kenney/development-essentials/Noise/perlin-noise.png",
+      "source": "Kenney Development Essentials",
+      "sourceUrl": "https://kenney.nl/assets/development-essentials",
+      "license": "CC0-1.0",
+      "tags": [
+        "2d",
+        "prototyping",
+        "kenney",
+        "development-essentials"
+      ],
+      "fileType": "png"
+    }
+  ]
 }
