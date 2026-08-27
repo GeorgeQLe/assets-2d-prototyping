@@ -4,7 +4,7 @@
 
 ## Stats
 
-- **Total assets**: 13
+- **Total assets**: 19
 - **License**: CC0-1.0 (all Kenney assets are public domain)
 - **Source**: [kenney.nl](https://kenney.nl)
 
@@ -12,7 +12,7 @@
 
 | Pack | Assets | License | Link |
 |------|--------|---------|------|
-| Kenney Development Essentials | 13 | CC0-1.0 | [Link](https://kenney.nl/assets/development-essentials) |
+| Kenney Development Essentials | 19 | CC0-1.0 | [Link](https://kenney.nl/assets/development-essentials) |
 
 ## Structure
 
@@ -21,7 +21,7 @@ assets-2d-prototyping/
 ├── assets/kenney/    # Organized by source pack
 ├── previews/         # Pack preview images
 ├── LICENSES/         # License files per pack
-├── manifest.json     # Machine-readable asset index (13 entries)
+├── manifest.json     # Machine-readable asset index (19 entries)
 ├── tags.json         # Genre, theme, style tags
 └── README.md
 ```
